@@ -1,0 +1,3 @@
+interface TeamParams {
+  id: string;
+}

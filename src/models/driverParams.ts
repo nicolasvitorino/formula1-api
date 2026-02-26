@@ -1,0 +1,3 @@
+interface DriverParams {
+  name: string;
+}
